@@ -1,0 +1,285 @@
+// 1450px
+@include xxxxlg-xxxxxlg {
+  // @include hero-xxxxlg-xxxxxlg;
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  h1 {
+    font-size: 55px;
+  }
+  h2 {
+    font-size: 50px;
+  }
+  h3 {
+    font-size: 35px;
+  }
+  p {
+    font-size: 22px;
+  }
+  @include hero-xxxlg-xxxxlg;
+  @include customers-xxxlg-xxxxlg;
+}
+// 1250px
+@include xlg-xxlg-extra {
+  @include hero-xlg-xxlg-extra;
+}
+// 1180px
+@include xlg-xxlg {
+  .auto__container {
+    padding: 0 30px;
+  }
+  h1 {
+    font-size: 45px;
+  }
+  h2 {
+    font-size: 40px;
+  }
+  h3 {
+    font-size: 30px;
+  }
+  h4 {
+    font-size: 25px;
+    &.big {
+      font-size: 27px;
+    }
+  }
+  h5 {
+    font-size: 20px;
+  }
+  p {
+    font-size: 20px;
+    &.big {
+      font-size: 25px;
+    }
+  }
+
+  @include hero-xlg-xxlg;
+  @include blueprint-xlg-xxlg;
+  @include join-xlg-xxlg;
+}
+// 1024px
+@include lg-xlg {
+  ::-webkit-scrollbar {
+    display: none;
+  }
+  h1 {
+    font-size: 40px;
+  }
+  h2 {
+    font-size: 35px;
+  }
+  h3 {
+    font-size: 25px;
+  }
+  h4 {
+    font-size: 20px;
+    &.big {
+      font-size: 22px;
+    }
+  }
+  h5 {
+    font-size: 17px;
+  }
+  p {
+    font-size: 18px;
+    &.big {
+      font-size: 22px;
+    }
+    &.ex {
+      font-size: 16px;
+    }
+    &.sm {
+      font-size: 14px;
+    }
+  }
+  @include hero-lg-xlg;
+  @include education-lg-xlg;
+  @include blueprint-lg-xlg;
+  @include join-lg-xlg;
+}
+// 930px
+@include md-lg {
+  .modal {
+    &__inner {
+      padding: 50px 20px;
+      &-logo {
+        width: 90px;
+        margin-bottom: 30px;
+      }
+    }
+  }
+  @include hero-md-lg;
+  @include customers-md-lg;
+  @include blueprint-md-lg;
+  //   welcome page
+  @include welcome-md-lg;
+}
+// 750px
+@include sm-md {
+  .auto__container {
+    padding: 0 20px;
+  }
+  h1 {
+    font-size: 35px;
+  }
+  h2 {
+    font-size: 30px;
+  }
+  h3 {
+    font-size: 22px;
+  }
+  p {
+    &.big {
+      font-size: 20px;
+    }
+  }
+  .button {
+    padding: 16px 30px;
+    &.secondary {
+      font-size: 18px;
+    }
+  }
+  @include hero-sm-md;
+  @include education-sm-md;
+  @include blueprint-sm-md;
+}
+// 650px
+@include sm-md-extra {
+  @include hero-sm-md-extra;
+}
+// 540px
+@include xsm-sm {
+  h1 {
+    font-size: 30px;
+  }
+  h2 {
+    font-size: 25px;
+  }
+  h3 {
+    font-size: 20px;
+  }
+  h4 {
+    font-size: 17px;
+    &.big {
+      font-size: 20px;
+    }
+  }
+  h5 {
+    font-size: 15px;
+  }
+  p {
+    font-size: 15px;
+    line-height: 130%;
+    &.big {
+      font-size: 18px;
+    }
+    &.ex {
+      font-size: 14px;
+    }
+    &.sm {
+      font-size: 13px;
+    }
+  }
+  .input {
+    padding: 6px;
+    &.big {
+      input {
+        padding: 14px 12px;
+      }
+    }
+    input {
+      font-size: 13px;
+      padding: 14px 140px 14px 12px;
+      border-radius: 7px;
+    }
+  }
+  .button {
+    padding: 14px 24px;
+    &.secondary {
+      font-size: 16px;
+      span {
+        width: 18px;
+        height: 18px;
+      }
+    }
+    &.primary {
+      font-size: 14px;
+    }
+    &.sm {
+      font-size: 13px;
+      padding: 12px 18px;
+    }
+    span {
+      width: 14px;
+      height: 14px;
+    }
+  }
+  .modal {
+    &__inner {
+      padding: 30px 20px;
+      &-logo {
+        width: 70px;
+        margin-bottom: 24px;
+      }
+      h2 {
+        margin-bottom: 24px;
+      }
+      .input {
+        margin-bottom: 12px;
+      }
+      .button {
+        &.sm {
+          padding: 16px;
+        }
+      }
+    }
+  }
+  @include hero-xsm-sm;
+  @include education-xsm-sm;
+  @include blueprint-xsm-sm;
+  @include join-xsm-sm;
+  @include welcome-xsm-sm;
+}
+// 440px
+@include xxsm-xsm {
+  h1 {
+    font-size: 24px;
+  }
+  h2 {
+    font-size: 22px;
+  }
+  p {
+    &.big {
+      font-size: 16px;
+    }
+    &.ex {
+        font-size: 13px;
+    }
+  }
+
+  @include hero-xxsm-xsm;
+  @include customers-xxsm-xsm;
+}
+// 390px
+@include xxxsm-xxsm {
+    .review {
+        &__images {
+            width: 130px;
+            margin-right: 10px;
+        }
+        &__content {
+            &-stars {
+                margin-bottom: 2px;
+                span {
+                    margin-right: 2px;
+                    width: 18px;
+                    height: 18px;
+                }
+            }
+            p.sm {
+                font-size: 11px;
+            }
+        }
+      }
+  // @include hero-xxxsm-xxsm;
+}

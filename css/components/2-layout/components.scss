@@ -1,0 +1,266 @@
+h1 {
+  font-weight: 600;
+  font-size: 65px;
+  line-height: 110%;
+  color: $main;
+}
+h2 {
+  font-size: 55px;
+  font-weight: 600;
+  line-height: 130%;
+  color: $main;
+}
+
+h3 {
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 130%;
+  color: $main;
+}
+
+h4 {
+  font-weight: 600;
+  font-size: 30px;
+  line-height: 110%;
+  letter-spacing: 0.03em;
+  font-family: $poppins;
+  color: $main;
+  &.big {
+    font-size: 32px;
+    line-height: 130%;
+    letter-spacing: 0;
+  }
+}
+
+h5 {
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 140%;
+  color: $main;
+}
+
+h6 {
+}
+p {
+  &.sm {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 150%;
+  }
+  &.big {
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 130%;
+    color: #777e90;
+  }
+  &.ex {
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 150%;
+    color: #777e90;
+  }
+}
+.main {
+  overflow: hidden;
+}
+.button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: 0.3s ease;
+  border-radius: 8px;
+  padding: 20px 40px;
+
+  &.primary {
+    background-color: $primary;
+    font-size: 18px;
+    line-height: 100%;
+    font-weight: 500;
+    color: $white;
+    &:hover {
+        opacity: 1;
+        background-color: $main;
+    }
+  }
+  &.secondary {
+    background-color: $blue;
+    box-shadow: 0px 16px 24px -8px rgba(46, 144, 250, 0.6);
+    font-size: 20px;
+    line-height: 100%;
+    font-weight: 700;
+    color: $white;
+    &:hover {
+        opacity: 1;
+        background-color: $red;
+    }
+    span {
+      width: 24px;
+      height: 24px;
+    }
+  }
+  &.sm {
+    padding: 16px 24px;
+    font-size: 16px;
+  }
+  span {
+    width: 16px;
+    height: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 8px;
+    svg {
+      width: 100%;
+      height: 100%;
+      color: $white;
+      transition: 0.3s ease;
+    }
+  }
+}
+.input {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 8px;
+  position: relative;
+  box-sizing: border-box;
+  &.big {
+    padding: 0;
+    input {
+      position: relative;
+      padding: 20px 16px;
+    }
+  }
+  input {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 150%;
+    font-family: $mainFont;
+    color: $main;
+    border-radius: 10px;
+    border: 1px solid #b1b5c3;
+    background-color: $white;
+    padding: 20px 200px 20px 16px;
+    z-index: 1;
+    box-sizing: border-box;
+    &::placeholder {
+      color: #4e566d;
+    }
+  }
+  .button {
+    position: relative;
+    z-index: 2;
+  }
+}
+.review {
+    width: 100%;
+    max-width: 341px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    &__images {
+        width: 152px;
+        margin-right: 16px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        img {
+            width: 100%;
+        }
+    }
+    &__content {
+        display: flex;
+        flex-direction: column;
+        &-stars {
+            display: flex;
+            margin-bottom: 4px;
+            span {
+                width: 20px;
+                height: 20px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                margin-right: 4px;
+                &:last-child {
+                    margin: 0;
+                }
+                img {
+                    width: 100%;
+                }
+            }
+        }
+        p{
+            
+        }
+    }
+}
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  box-sizing: border-box;
+  background-color: rgba($black, 0.28);
+  z-index: 9999;
+  animation: fadeIn 0.3s ease;
+  &.active {
+    display: flex;
+  }
+  &__inner {
+    width: 100%;
+    max-width: 965px;
+    margin: auto;
+    background-color: $white;
+    padding: 80px 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    &-logo {
+      width: 120px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-bottom: 40px;
+      img {
+        width: 100%;
+      }
+    }
+    &-form {
+      width: 100%;
+      max-width: 670px;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    .input {
+      width: 100%;
+      margin-bottom: 24px;
+    }
+    .button {
+      width: 100%;
+      &.sm {
+        padding: 20px;
+      }
+    }
+  }
+}
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
